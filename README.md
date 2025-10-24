@@ -30,6 +30,6 @@ This project is a simple Pong game implemented using HTML, CSS, and JavaScript. 
 
 Feel free to modify the code to add new features, change the appearance, or improve the gameplay!
 
-![alt text](<Screenshot 2025-10-24 at 6.37.58 PM.png>)
+![alt text](image.png)
 
 Enjoy playing Pong!
