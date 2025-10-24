@@ -1,0 +1,19 @@
+body {
+    background: #20232a;
+    color: #61dafb;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+#gameContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+#pongCanvas {
+    background: #222;
+    border: 3px solid #61dafb;
+    box-shadow: 0 0 20px #61dafb50;
+}
